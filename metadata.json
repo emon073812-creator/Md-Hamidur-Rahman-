@@ -1,0 +1,6 @@
+{
+  "name": "মাদ্রাসা স্মার্ট কন্টাক্ট",
+  "description": "মাদ্রাসা ও স্কুল শিক্ষকদের জন্য শিক্ষার্থী কন্টাক্ট, দৈনিক হাজিরা, অনুপস্থিত তালিকা এবং এক-ট্যাপ কল, হোয়াটসঅ্যাপ ও এসএমএস অ্যাপ।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

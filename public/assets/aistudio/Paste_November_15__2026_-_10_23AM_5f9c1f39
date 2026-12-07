@@ -1,0 +1,730 @@
+2026-11-15 10:21:27.591  3678-7892  OplusAppQu...Controller system_server                        E  notifyStartActivityFromRecents task:Task{f611aea #4233 type=standard A=10567:com.aistudio.linkmesh.qrxvzt} mStartFromRecents:true mStartFromSlide:false callingUid:10208
+2026-11-15 10:21:27.594  3678-3792  QosSceneRe...tartScene] system_server                        E  notifyActivityStart get launchedFromUid failed through AppManager! launchedFromPackage: com.android.shell, pkg: com.aistudio.linkmesh.qrxvzt
+2026-11-15 10:21:27.690  3678-3754  OplusAppQu...Controller system_server                        E  scheduleHideStartingSurface addAfterPrepareSurface for:ActivityRecord{73758842 u0 com.aistudio.linkmesh.qrxvzt/com.example.ui.SplashActivity
+2026-11-15 10:21:27.738  3678-3813  OplusThermalStats       system_server                        E  Error getting package info: com.aistudio.linkmesh.qrxvzt
+2026-11-15 10:21:27.766 16694-16694 Configuration           com.aistudio.linkmesh.qrxvzt         V  Updating configuration, locales updated from [] to [en_GB]
+2026-11-15 10:21:27.971 16694-16694 ResourcesManagerExtImpl com.aistudio.linkmesh.qrxvzt         D  applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:-1
+2026-11-15 10:21:28.123 16694-16733 DisplayManager          com.aistudio.linkmesh.qrxvzt         I  Choreographer implicitly registered for the refresh rate.
+2026-11-15 10:21:28.129 16694-16694 ResourcesManagerExtImpl com.aistudio.linkmesh.qrxvzt         D  applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:0
+2026-11-15 10:21:28.213 16694-16694 OplusPredi...Controller com.aistudio.linkmesh.qrxvzt         D  should not HookOnBackInvokedCallbackEnabled for application com.example.ui.SplashActivity@6f8dfe9 sdk: 36
+2026-11-15 10:21:28.213 16694-16694 OplusPredi...Controller com.aistudio.linkmesh.qrxvzt         D  should not HookOnBackInvokedCallbackEnabled for application com.example.ui.SplashActivity@6f8dfe9 sdk: 36
+2026-11-15 10:21:28.273 16694-16694 OplusCusto...ionManager com.aistudio.linkmesh.qrxvzt         E  sInstance is null, start a new sInstance
+2026-11-15 10:21:28.318 16694-16694 ActivityThread          com.aistudio.linkmesh.qrxvzt         D  ComponentInfo{com.aistudio.linkmesh.qrxvzt/com.example.ui.SplashActivity} checkFinished=false 2
+2026-11-15 10:21:28.318 16694-16694 ResourcesManagerExtImpl com.aistudio.linkmesh.qrxvzt         D  applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:0
+2026-11-15 10:21:28.329 16694-16694 OplusInputMethodUtil    com.aistudio.linkmesh.qrxvzt         D  init sDebug to false, init sDebugIme to false, init sAlwaysOn to false
+2026-11-15 10:21:28.329 16694-16694 OplusInputMethodUtil    com.aistudio.linkmesh.qrxvzt         D  updateDebugToClass InputMethodManager.DEBUG = false
+2026-11-15 10:21:28.329 16694-16694 OplusInputMethodUtil    com.aistudio.linkmesh.qrxvzt         D  updateDebugToClass ImeFocusController.DEBUG = false
+2026-11-15 10:21:28.329 16694-16694 OplusInputMethodUtil    com.aistudio.linkmesh.qrxvzt         D  updateDebugToClass OnBackInvokedDispatcher.DEBUG = false
+2026-11-15 10:21:28.329 16694-16694 OplusInputMethodUtil    com.aistudio.linkmesh.qrxvzt         D  updateDebugToClass InsetsController.DEBUG = false
+2026-11-15 10:21:28.329 16694-16694 OplusInputMethodUtil    com.aistudio.linkmesh.qrxvzt         D  updateDebugToClass BaseInputConnection.DEBUG = false
+2026-11-15 10:21:28.367 16694-16694 ResourcesManagerExtImpl com.aistudio.linkmesh.qrxvzt         D  applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:0
+2026-11-15 10:21:28.386 16694-16694 AndroidRuntime          com.aistudio.linkmesh.qrxvzt         E  FATAL EXCEPTION: main
+                                                                                                    Process: com.aistudio.linkmesh.qrxvzt, PID: 16694
+                                                                                                    android.app.RemoteServiceException$BadForegroundServiceNotificationException: Bad notification(tag=null, id=1001) posted from package com.aistudio.linkmesh.qrxvzt, crashing app(uid=10567, pid=16694): Couldn't create icon StatusBarIcon(icon=Icon(typ=RESOURCE pkg=com.aistudio.linkmesh.qrxvzt id=0x7f0f0000) visible user=0 )
+                                                                                                    	at android.app.ActivityThread.throwRemoteServiceException(ActivityThread.java:2621)
+                                                                                                    	at android.app.ActivityThread.-$$Nest$mthrowRemoteServiceException(ActivityThread.java:0)
+                                                                                                    	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:3033)
+                                                                                                    	at android.os.Handler.dispatchMessage(Handler.java:115)
+                                                                                                    	at android.os.Looper.loopOnce(Looper.java:302)
+                                                                                                    	at android.os.Looper.loop(Looper.java:412)
+                                                                                                    	at android.app.ActivityThread.main(ActivityThread.java:9992)
+                                                                                                    	at java.lang.reflect.Method.invoke(Native Method)
+                                                                                                    	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:613)
+                                                                                                    	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1074)
+2026-11-15 10:21:38.839  3678-6601  OplusAppQu...Controller system_server                        E  notifyStartActivityFromRecents task:Task{f611aea #4233 type=standard A=10567:com.aistudio.linkmesh.qrxvzt} mStartFromRecents:true mStartFromSlide:false callingUid:10208
+2026-11-15 10:21:38.843  3678-3792  QosSceneRe...tartScene] system_server                        E  notifyActivityStart get launchedFromUid failed through AppManager! launchedFromPackage: com.android.shell, pkg: com.aistudio.linkmesh.qrxvzt
+2026-11-15 10:21:38.929  3678-3754  OplusAppQu...Controller system_server                        E  scheduleHideStartingSurface addAfterPrepareSurface for:ActivityRecord{192752598 u0 com.aistudio.linkmesh.qrxvzt/com.example.ui.SplashActivity
+2026-11-15 10:21:39.007  3678-3813  OplusThermalStats       system_server                        E  Error getting package info: com.aistudio.linkmesh.qrxvzt
+2026-11-15 10:21:39.015 17023-17023 Configuration           com.aistudio.linkmesh.qrxvzt         V  Updating configuration, locales updated from [] to [en_GB]
+2026-11-15 10:21:39.211 17023-17023 ResourcesManagerExtImpl com.aistudio.linkmesh.qrxvzt         D  applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:-1
+2026-11-15 10:21:39.372 17023-17057 DisplayManager          com.aistudio.linkmesh.qrxvzt         I  Choreographer implicitly registered for the refresh rate.
+2026-11-15 10:21:39.377 17023-17023 ResourcesManagerExtImpl com.aistudio.linkmesh.qrxvzt         D  applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:0
+2026-11-15 10:21:39.459 17023-17023 OplusPredi...Controller com.aistudio.linkmesh.qrxvzt         D  should not HookOnBackInvokedCallbackEnabled for application com.example.ui.SplashActivity@6f8dfe9 sdk: 36
+2026-11-15 10:21:39.459 17023-17023 OplusPredi...Controller com.aistudio.linkmesh.qrxvzt         D  should not HookOnBackInvokedCallbackEnabled for application com.example.ui.SplashActivity@6f8dfe9 sdk: 36
+2026-11-15 10:21:39.519 17023-17023 OplusCusto...ionManager com.aistudio.linkmesh.qrxvzt         E  sInstance is null, start a new sInstance
+2026-11-15 10:21:39.564 17023-17023 ActivityThread          com.aistudio.linkmesh.qrxvzt         D  ComponentInfo{com.aistudio.linkmesh.qrxvzt/com.example.ui.SplashActivity} checkFinished=false 2
+2026-11-15 10:21:39.564 17023-17023 ResourcesManagerExtImpl com.aistudio.linkmesh.qrxvzt         D  applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:0
+2026-11-15 10:21:39.574 17023-17023 OplusInputMethodUtil    com.aistudio.linkmesh.qrxvzt         D  init sDebug to false, init sDebugIme to false, init sAlwaysOn to false
+2026-11-15 10:21:39.574 17023-17023 OplusInputMethodUtil    com.aistudio.linkmesh.qrxvzt         D  updateDebugToClass InputMethodManager.DEBUG = false
+2026-11-15 10:21:39.574 17023-17023 OplusInputMethodUtil    com.aistudio.linkmesh.qrxvzt         D  updateDebugToClass ImeFocusController.DEBUG = false
+2026-11-15 10:21:39.574 17023-17023 OplusInputMethodUtil    com.aistudio.linkmesh.qrxvzt         D  updateDebugToClass OnBackInvokedDispatcher.DEBUG = false
+2026-11-15 10:21:39.574 17023-17023 OplusInputMethodUtil    com.aistudio.linkmesh.qrxvzt         D  updateDebugToClass InsetsController.DEBUG = false
+2026-11-15 10:21:39.575 17023-17023 OplusInputMethodUtil    com.aistudio.linkmesh.qrxvzt         D  updateDebugToClass BaseInputConnection.DEBUG = false
+2026-11-15 10:21:39.612 17023-17023 ResourcesManagerExtImpl com.aistudio.linkmesh.qrxvzt         D  applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:0
+2026-11-15 10:21:39.630 17023-17023 AndroidRuntime          com.aistudio.linkmesh.qrxvzt         E  FATAL EXCEPTION: main
+                                                                                                    Process: com.aistudio.linkmesh.qrxvzt, PID: 17023
+                                                                                                    android.app.RemoteServiceException$BadForegroundServiceNotificationException: Bad notification(tag=null, id=1001) posted from package com.aistudio.linkmesh.qrxvzt, crashing app(uid=10567, pid=17023): Couldn't create icon StatusBarIcon(icon=Icon(typ=RESOURCE pkg=com.aistudio.linkmesh.qrxvzt id=0x7f0f0000) visible user=0 )
+                                                                                                    	at android.app.ActivityThread.throwRemoteServiceException(ActivityThread.java:2621)
+                                                                                                    	at android.app.ActivityThread.-$$Nest$mthrowRemoteServiceException(ActivityThread.java:0)
+                                                                                                    	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:3033)
+                                                                                                    	at android.os.Handler.dispatchMessage(Handler.java:115)
+                                                                                                    	at android.os.Looper.loopOnce(Looper.java:302)
+                                                                                                    	at android.os.Looper.loop(Looper.java:412)
+                                                                                                    	at android.app.ActivityThread.main(ActivityThread.java:9992)
+                                                                                                    	at java.lang.reflect.Method.invoke(Native Method)
+                                                                                                    	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:613)
+                                                                                                    	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1074)
+2026-11-15 10:21:47.590  3678-8293  OplusAppQu...Controller system_server                        E  notifyStartActivityFromRecents task:Task{f611aea #4233 type=standard A=10567:com.aistudio.linkmesh.qrxvzt} mStartFromRecents:true mStartFromSlide:false callingUid:10208
+2026-11-15 10:21:47.594  3678-3792  QosSceneRe...tartScene] system_server                        E  notifyActivityStart get launchedFromUid failed through AppManager! launchedFromPackage: com.android.shell, pkg: com.aistudio.linkmesh.qrxvzt
+2026-11-15 10:21:47.691  3678-3754  OplusAppQu...Controller system_server                        E  scheduleHideStartingSurface addAfterPrepareSurface for:ActivityRecord{124884522 u0 com.aistudio.linkmesh.qrxvzt/com.example.ui.SplashActivity
+2026-11-15 10:21:47.769  3678-3813  OplusThermalStats       system_server                        E  Error getting package info: com.aistudio.linkmesh.qrxvzt
+2026-11-15 10:21:47.793 17133-17133 Configuration           com.aistudio.linkmesh.qrxvzt         V  Updating configuration, locales updated from [] to [en_GB]
+2026-11-15 10:21:47.972 17133-17133 ResourcesManagerExtImpl com.aistudio.linkmesh.qrxvzt         D  applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:-1
+2026-11-15 10:21:48.104 17133-17167 DisplayManager          com.aistudio.linkmesh.qrxvzt         I  Choreographer implicitly registered for the refresh rate.
+2026-11-15 10:21:48.109 17133-17133 ResourcesManagerExtImpl com.aistudio.linkmesh.qrxvzt         D  applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:0
+2026-11-15 10:21:48.187 17133-17133 OplusPredi...Controller com.aistudio.linkmesh.qrxvzt         D  should not HookOnBackInvokedCallbackEnabled for application com.example.ui.SplashActivity@f93e070 sdk: 36
+2026-11-15 10:21:48.187 17133-17133 OplusPredi...Controller com.aistudio.linkmesh.qrxvzt         D  should not HookOnBackInvokedCallbackEnabled for application com.example.ui.SplashActivity@f93e070 sdk: 36
+2026-11-15 10:21:48.245 17133-17133 OplusCusto...ionManager com.aistudio.linkmesh.qrxvzt         E  sInstance is null, start a new sInstance
+2026-11-15 10:21:48.290 17133-17133 ActivityThread          com.aistudio.linkmesh.qrxvzt         D  ComponentInfo{com.aistudio.linkmesh.qrxvzt/com.example.ui.SplashActivity} checkFinished=false 2
+2026-11-15 10:21:48.290 17133-17133 ResourcesManagerExtImpl com.aistudio.linkmesh.qrxvzt         D  applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:0
+2026-11-15 10:21:48.300 17133-17133 OplusInputMethodUtil    com.aistudio.linkmesh.qrxvzt         D  init sDebug to false, init sDebugIme to false, init sAlwaysOn to false
+2026-11-15 10:21:48.300 17133-17133 OplusInputMethodUtil    com.aistudio.linkmesh.qrxvzt         D  updateDebugToClass InputMethodManager.DEBUG = false
+2026-11-15 10:21:48.300 17133-17133 OplusInputMethodUtil    com.aistudio.linkmesh.qrxvzt         D  updateDebugToClass ImeFocusController.DEBUG = false
+2026-11-15 10:21:48.300 17133-17133 OplusInputMethodUtil    com.aistudio.linkmesh.qrxvzt         D  updateDebugToClass OnBackInvokedDispatcher.DEBUG = false
+2026-11-15 10:21:48.300 17133-17133 OplusInputMethodUtil    com.aistudio.linkmesh.qrxvzt         D  updateDebugToClass InsetsController.DEBUG = false
+2026-11-15 10:21:48.300 17133-17133 OplusInputMethodUtil    com.aistudio.linkmesh.qrxvzt         D  updateDebugToClass BaseInputConnection.DEBUG = false
+2026-11-15 10:21:48.339 17133-17133 ResourcesManagerExtImpl com.aistudio.linkmesh.qrxvzt         D  applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:0
+2026-11-15 10:21:48.358 17133-17133 AndroidRuntime          com.aistudio.linkmesh.qrxvzt         E  FATAL EXCEPTION: main
+                                                                                                    Process: com.aistudio.linkmesh.qrxvzt, PID: 17133
+                                                                                                    android.app.RemoteServiceException$BadForegroundServiceNotificationException: Bad notification(tag=null, id=1001) posted from package com.aistudio.linkmesh.qrxvzt, crashing app(uid=10567, pid=17133): Couldn't create icon StatusBarIcon(icon=Icon(typ=RESOURCE pkg=com.aistudio.linkmesh.qrxvzt id=0x7f0f0000) visible user=0 )
+                                                                                                    	at android.app.ActivityThread.throwRemoteServiceException(ActivityThread.java:2621)
+                                                                                                    	at android.app.ActivityThread.-$$Nest$mthrowRemoteServiceException(ActivityThread.java:0)
+                                                                                                    	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:3033)
+                                                                                                    	at android.os.Handler.dispatchMessage(Handler.java:115)
+                                                                                                    	at android.os.Looper.loopOnce(Looper.java:302)
+                                                                                                    	at android.os.Looper.loop(Looper.java:412)
+                                                                                                    	at android.app.ActivityThread.main(ActivityThread.java:9992)
+                                                                                                    	at java.lang.reflect.Method.invoke(Native Method)
+                                                                                                    	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:613)
+                                                                                                    	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1074)
+2026-11-15 10:21:54.730  3678-7908  OplusAppQu...Controller system_server                        E  notifyStartActivity intent:Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 xflg=0x4 cmp=com.aistudio.linkmesh.qrxvzt/com.example.ui.SplashActivity bnds=[294,1287][540,1557] (has extras) }
+2026-11-15 10:21:54.808 17287-17287 linkmesh.qrxvzt         com.aistudio.linkmesh.qrxvzt         I  Late-enabling -Xcheck:jni
+2026-11-15 10:21:54.851 17287-17287 linkmesh.qrxvzt         com.aistudio.linkmesh.qrxvzt         E  Unknown bits set in runtime_flags: 0x40000000
+2026-11-15 10:21:54.851 17287-17287 linkmesh.qrxvzt         com.aistudio.linkmesh.qrxvzt         I  Using generational CollectorTypeCMC GC.
+2026-11-15 10:21:54.857  3678-3754  OplusAppQu...Controller system_server                        E  scheduleHideStartingSurface addAfterPrepareSurface for:ActivityRecord{234811161 u0 com.aistudio.linkmesh.qrxvzt/com.example.ui.SplashActivity
+2026-11-15 10:21:54.861 17287-17287 nativeloader            com.aistudio.linkmesh.qrxvzt         D  Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+2026-11-15 10:21:54.869 17287-17287 OplusActiv...eadExtImpl com.aistudio.linkmesh.qrxvzt         D  java.lang.NoSuchMethodException: dalvik.system.VMRuntime.SupressionGC [int, int]
+2026-11-15 10:21:54.870 17287-17287 libc                    com.aistudio.linkmesh.qrxvzt         W  Access denied finding property "persist.vendor.sys.activitylog"
+2026-11-15 10:21:54.871 17287-17287 OneTrace                com.aistudio.linkmesh.qrxvzt         I  Mark active for pid=17287? true
+2026-11-15 10:21:54.871 17287-17287 cutils-dev              com.aistudio.linkmesh.qrxvzt         D  otrace_set_tracing_enabled? true tag:0
+2026-11-15 10:21:54.871 17287-17292 cutils-dev              com.aistudio.linkmesh.qrxvzt         D  properties changed in otrace_seq_number_changed!
+2026-11-15 10:21:54.892  3678-3813  OplusThermalStats       system_server                        E  Error getting package info: com.aistudio.linkmesh.qrxvzt
+2026-11-15 10:21:54.901 17287-17298 OplusActivityManager    com.aistudio.linkmesh.qrxvzt         D  get AMS extension: android.os.BinderProxy@351821c
+2026-11-15 10:21:54.903 17287-17298 OplusAppHeapManager     com.aistudio.linkmesh.qrxvzt         D  java.lang.NoSuchMethodException: dalvik.system.VMRuntime.updateProcessValue [int, int, int]
+2026-11-15 10:21:54.904 17287-17298 SurfaceSyncGroup        com.aistudio.linkmesh.qrxvzt         D  preCreateSurfaceSyncGroupTimerThread
+2026-11-15 10:21:54.906 17287-17287 CompactWindowAppManager com.aistudio.linkmesh.qrxvzt         D  initCompactApplicationInfo CompactMode: , NormalMode: 
+2026-11-15 10:21:54.912 17287-17287 Configuration           com.aistudio.linkmesh.qrxvzt         V  Updating configuration, locales updated from [] to [en_GB]
+2026-11-15 10:21:54.914 17287-17287 OplusScrollToTopManager com.aistudio.linkmesh.qrxvzt         D  setIsInWhiteList false
+2026-11-15 10:21:54.915 17287-17287 OplusViewDebugManager   com.aistudio.linkmesh.qrxvzt         D  OplusViewDebugManager Constructor android.view.debug.OplusViewDebugManager@2ddb5ab [mHasViewDebugProperty true] [mHasMsgDebugProperty false] [DEBUG false] [EXTRAINFOENABLE false] [LIGHT_OS false]
+2026-11-15 10:21:54.930 17287-17287 libc                    com.aistudio.linkmesh.qrxvzt         W  Access denied finding property "ro.odm.prev.product.name"
+2026-11-15 10:21:54.988 26586-26586 Icon                    com.android.systemui                 E  Unable to load resource 0x7f0f0000 from pkg=com.aistudio.linkmesh.qrxvzt
+                                                                                                    android.content.res.Resources$NotFoundException: Drawable com.aistudio.linkmesh.qrxvzt:mipmap/ic_launcher with resource ID #0x7f0f0000
+                                                                                                    Caused by: android.content.res.Resources$NotFoundException: File res/mipmap-anydpi-v26/ic_launcher.xml from drawable resource ID #0x7f0f0000
+                                                                                                    	at android.content.res.ResourcesImpl.loadDrawableForCookie(ResourcesImpl.java:1165)
+                                                                                                    	at android.content.res.ResourcesImpl.loadDrawable(ResourcesImpl.java:910)
+                                                                                                    	at android.content.res.Resources.loadDrawable(Resources.java:1070)
+                                                                                                    	at android.content.res.Resources.getDrawableForDensity(Resources.java:1060)
+                                                                                                    	at android.content.res.Resources.getDrawable(Resources.java:997)
+                                                                                                    	at android.graphics.drawable.Icon.loadDrawableInner(Icon.java:484)
+                                                                                                    	at android.graphics.drawable.Icon.loadDrawable(Icon.java:373)
+                                                                                                    	at android.graphics.drawable.Icon.loadDrawableAsUser(Icon.java:591)
+                                                                                                    	at com.android.systemui.statusbar.StatusBarIconView.getIcon(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:73)
+                                                                                                    	at com.android.systemui.statusbar.StatusBarIconView.updateDrawable(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:18)
+                                                                                                    	at com.android.systemui.statusbar.StatusBarIconView.set(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:123)
+                                                                                                    	at com.android.systemui.statusbar.notification.icon.IconManager.setIcon(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:92)
+                                                                                                    	at com.android.systemui.statusbar.notification.icon.IconManager.createIcons(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:100)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.inflation.NotificationRowBinderImpl.inflateViews(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:41)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.NotifInflaterImpl.inflateViewsImpl(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:10)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.NotifInflaterImpl.inflateViews(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:6)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.coordinator.PreparationCoordinator.inflateEntry(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:44)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.coordinator.PreparationCoordinator.inflateRequiredNotifViews(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:167)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.coordinator.PreparationCoordinator$$ExternalSyntheticLambda1.onBeforeFinalizeFilter(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:122)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.ShadeListBuilder$$ExternalSyntheticLambda11.accept(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:10)
+                                                                                                    	at com.android.systemui.util.NamedListenerSet.forEachTraced(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:13)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.ShadeListBuilder.$r8$lambda$l4PwF27vkvsssdGTFjxwGcU4jjs(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:179)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.ShadeListBuilder$$ExternalSyntheticLambda10.run(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:3)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.NotifPipelineChoreographerImpl$frameCallback$1.doFrame(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:41)
+                                                                                                    	at android.view.Choreographer$CallbackRecord.run(Choreographer.java:1850)
+                                                                                                    	at android.view.Choreographer$CallbackRecord.run(Choreographer.java:1861)
+                                                                                                    	at android.view.Choreographer.doCallbacks(Choreographer.java:1373)
+                                                                                                    	at android.view.Choreographer.doFrame(Choreographer.java:1225)
+2026-11-15 10:21:54.990 26586-26586 Icon                    com.android.systemui                 E  	at android.view.Choreographer$FrameDisplayEventReceiver.run(Choreographer.java:1835)
+                                                                                                    	at android.os.Handler.handleCallback(Handler.java:1027)
+                                                                                                    	at android.os.Handler.dispatchMessage(Handler.java:108)
+                                                                                                    	at android.os.Looper.loopOnce(Looper.java:302)
+                                                                                                    	at android.os.Looper.loop(Looper.java:412)
+                                                                                                    	at android.app.ActivityThread.main(ActivityThread.java:9992)
+                                                                                                    	at java.lang.reflect.Method.invoke(Native Method)
+                                                                                                    	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:613)
+                                                                                                    	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1074)
+                                                                                                    Caused by: android.content.res.Resources$NotFoundException: Drawable com.aistudio.linkmesh.qrxvzt:drawable/ic_launcher_background with resource ID #0x7f0700a0
+                                                                                                    Caused by: android.content.res.Resources$NotFoundException: File res/drawable/ic_launcher_background.xml from drawable resource ID #0x7f0700a0
+                                                                                                    	at android.content.res.ResourcesImpl.loadDrawableForCookie(ResourcesImpl.java:1165)
+                                                                                                    	at android.content.res.ResourcesImpl.loadDrawable(ResourcesImpl.java:910)
+                                                                                                    	at android.content.res.Resources.loadDrawable(Resources.java:1070)
+                                                                                                    	at android.content.res.TypedArray.getDrawableForDensity(TypedArray.java:1027)
+                                                                                                    	at android.graphics.drawable.AdaptiveIconDrawable.updateLayerFromTypedArray(AdaptiveIconDrawable.java:590)
+                                                                                                    	at android.graphics.drawable.AdaptiveIconDrawable.inflateLayers(AdaptiveIconDrawable.java:554)
+                                                                                                    	at android.graphics.drawable.AdaptiveIconDrawable.inflate(AdaptiveIconDrawable.java:270)
+                                                                                                    	at android.graphics.drawable.DrawableInflater.inflateFromXmlForDensity(DrawableInflater.java:141)
+                                                                                                    	at android.graphics.drawable.Drawable.createFromXmlInnerForDensity(Drawable.java:1395)
+                                                                                                    	at android.graphics.drawable.Drawable.createFromXmlForDensity(Drawable.java:1356)
+                                                                                                    	at android.content.res.ResourcesImpl.loadXmlDrawable(ResourcesImpl.java:1197)
+                                                                                                    	at android.content.res.ResourcesImpl.loadDrawableForCookie(ResourcesImpl.java:1129)
+                                                                                                    	at android.content.res.ResourcesImpl.loadDrawable(ResourcesImpl.java:910)
+                                                                                                    	at android.content.res.Resources.loadDrawable(Resources.java:1070)
+                                                                                                    	at android.content.res.Resources.getDrawableForDensity(Resources.java:1060)
+                                                                                                    	at android.content.res.Resources.getDrawable(Resources.java:997)
+                                                                                                    	at android.graphics.drawable.Icon.loadDrawableInner(Icon.java:484)
+                                                                                                    	at android.graphics.drawable.Icon.loadDrawable(Icon.java:373)
+                                                                                                    	at android.graphics.drawable.Icon.loadDrawableAsUser(Icon.java:591)
+                                                                                                    	at com.android.systemui.statusbar.StatusBarIconView.getIcon(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:73)
+                                                                                                    	at com.android.systemui.statusbar.StatusBarIconView.updateDrawable(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:18)
+                                                                                                    	at com.android.systemui.statusbar.StatusBarIconView.set(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:123)
+                                                                                                    	at com.android.systemui.statusbar.notification.icon.IconManager.setIcon(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:92)
+                                                                                                    	at com.android.systemui.statusbar.notification.icon.IconManager.createIcons(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:100)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.inflation.NotificationRowBinderImpl.inflateViews(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:41)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.NotifInflaterImpl.inflateViewsImpl(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:10)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.NotifInflaterImpl.inflateViews(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:6)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.coordinator.PreparationCoordinator.inflateEntry(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:44)
+2026-11-15 10:21:54.997 26586-26586 Icon                    com.android.systemui                 E  Unable to load resource 0x7f0f0000 from pkg=com.aistudio.linkmesh.qrxvzt
+                                                                                                    android.content.res.Resources$NotFoundException: Drawable com.aistudio.linkmesh.qrxvzt:mipmap/ic_launcher with resource ID #0x7f0f0000
+                                                                                                    Caused by: android.content.res.Resources$NotFoundException: File res/mipmap-anydpi-v26/ic_launcher.xml from drawable resource ID #0x7f0f0000
+                                                                                                    	at android.content.res.ResourcesImpl.loadDrawableForCookie(ResourcesImpl.java:1165)
+                                                                                                    	at android.content.res.ResourcesImpl.loadDrawable(ResourcesImpl.java:910)
+                                                                                                    	at android.content.res.Resources.loadDrawable(Resources.java:1070)
+                                                                                                    	at android.content.res.Resources.getDrawableForDensity(Resources.java:1060)
+                                                                                                    	at android.content.res.Resources.getDrawable(Resources.java:997)
+                                                                                                    	at android.graphics.drawable.Icon.loadDrawableInner(Icon.java:484)
+                                                                                                    	at android.graphics.drawable.Icon.loadDrawable(Icon.java:373)
+                                                                                                    	at android.graphics.drawable.Icon.loadDrawableAsUser(Icon.java:591)
+                                                                                                    	at com.oplus.systemui.statusbar.OplusStatusBarIconViewExImpl.reloadIconFromContext(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:40)
+                                                                                                    	at com.android.systemui.statusbar.StatusBarIconView.getIcon(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:87)
+                                                                                                    	at com.android.systemui.statusbar.StatusBarIconView.updateDrawable(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:18)
+                                                                                                    	at com.android.systemui.statusbar.StatusBarIconView.set(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:123)
+                                                                                                    	at com.android.systemui.statusbar.notification.icon.IconManager.setIcon(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:92)
+                                                                                                    	at com.android.systemui.statusbar.notification.icon.IconManager.createIcons(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:100)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.inflation.NotificationRowBinderImpl.inflateViews(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:41)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.NotifInflaterImpl.inflateViewsImpl(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:10)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.NotifInflaterImpl.inflateViews(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:6)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.coordinator.PreparationCoordinator.inflateEntry(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:44)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.coordinator.PreparationCoordinator.inflateRequiredNotifViews(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:167)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.coordinator.PreparationCoordinator$$ExternalSyntheticLambda1.onBeforeFinalizeFilter(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:122)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.ShadeListBuilder$$ExternalSyntheticLambda11.accept(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:10)
+                                                                                                    	at com.android.systemui.util.NamedListenerSet.forEachTraced(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:13)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.ShadeListBuilder.$r8$lambda$l4PwF27vkvsssdGTFjxwGcU4jjs(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:179)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.ShadeListBuilder$$ExternalSyntheticLambda10.run(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:3)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.NotifPipelineChoreographerImpl$frameCallback$1.doFrame(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:41)
+                                                                                                    	at android.view.Choreographer$CallbackRecord.run(Choreographer.java:1850)
+2026-11-15 10:21:55.001 26586-26586 Icon                    com.android.systemui                 E  	at android.view.Choreographer$CallbackRecord.run(Choreographer.java:1861)
+                                                                                                    	at android.view.Choreographer.doCallbacks(Choreographer.java:1373)
+                                                                                                    	at android.view.Choreographer.doFrame(Choreographer.java:1225)
+                                                                                                    	at android.view.Choreographer$FrameDisplayEventReceiver.run(Choreographer.java:1835)
+                                                                                                    	at android.os.Handler.handleCallback(Handler.java:1027)
+                                                                                                    	at android.os.Handler.dispatchMessage(Handler.java:108)
+                                                                                                    	at android.os.Looper.loopOnce(Looper.java:302)
+                                                                                                    	at android.os.Looper.loop(Looper.java:412)
+                                                                                                    	at android.app.ActivityThread.main(ActivityThread.java:9992)
+                                                                                                    	at java.lang.reflect.Method.invoke(Native Method)
+                                                                                                    	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:613)
+                                                                                                    	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1074)
+                                                                                                    Caused by: android.content.res.Resources$NotFoundException: Drawable com.aistudio.linkmesh.qrxvzt:drawable/ic_launcher_background with resource ID #0x7f0700a0
+                                                                                                    Caused by: android.content.res.Resources$NotFoundException: File res/drawable/ic_launcher_background.xml from drawable resource ID #0x7f0700a0
+                                                                                                    	at android.content.res.ResourcesImpl.loadDrawableForCookie(ResourcesImpl.java:1165)
+                                                                                                    	at android.content.res.ResourcesImpl.loadDrawable(ResourcesImpl.java:910)
+                                                                                                    	at android.content.res.Resources.loadDrawable(Resources.java:1070)
+                                                                                                    	at android.content.res.TypedArray.getDrawableForDensity(TypedArray.java:1027)
+                                                                                                    	at android.graphics.drawable.AdaptiveIconDrawable.updateLayerFromTypedArray(AdaptiveIconDrawable.java:590)
+                                                                                                    	at android.graphics.drawable.AdaptiveIconDrawable.inflateLayers(AdaptiveIconDrawable.java:554)
+                                                                                                    	at android.graphics.drawable.AdaptiveIconDrawable.inflate(AdaptiveIconDrawable.java:270)
+                                                                                                    	at android.graphics.drawable.DrawableInflater.inflateFromXmlForDensity(DrawableInflater.java:141)
+                                                                                                    	at android.graphics.drawable.Drawable.createFromXmlInnerForDensity(Drawable.java:1395)
+                                                                                                    	at android.graphics.drawable.Drawable.createFromXmlForDensity(Drawable.java:1356)
+                                                                                                    	at android.content.res.ResourcesImpl.loadXmlDrawable(ResourcesImpl.java:1197)
+                                                                                                    	at android.content.res.ResourcesImpl.loadDrawableForCookie(ResourcesImpl.java:1129)
+                                                                                                    	at android.content.res.ResourcesImpl.loadDrawable(ResourcesImpl.java:910)
+                                                                                                    	at android.content.res.Resources.loadDrawable(Resources.java:1070)
+                                                                                                    	at android.content.res.Resources.getDrawableForDensity(Resources.java:1060)
+                                                                                                    	at android.content.res.Resources.getDrawable(Resources.java:997)
+                                                                                                    	at android.graphics.drawable.Icon.loadDrawableInner(Icon.java:484)
+                                                                                                    	at android.graphics.drawable.Icon.loadDrawable(Icon.java:373)
+                                                                                                    	at android.graphics.drawable.Icon.loadDrawableAsUser(Icon.java:591)
+                                                                                                    	at com.oplus.systemui.statusbar.OplusStatusBarIconViewExImpl.reloadIconFromContext(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:40)
+                                                                                                    	at com.android.systemui.statusbar.StatusBarIconView.getIcon(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:87)
+                                                                                                    	at com.android.systemui.statusbar.StatusBarIconView.updateDrawable(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:18)
+                                                                                                    	at com.android.systemui.statusbar.StatusBarIconView.set(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:123)
+                                                                                                    	at com.android.systemui.statusbar.notification.icon.IconManager.setIcon(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:92)
+                                                                                                    	at com.android.systemui.statusbar.notification.icon.IconManager.createIcons(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:100)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.inflation.NotificationRowBinderImpl.inflateViews(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:41)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.NotifInflaterImpl.inflateViewsImpl(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:10)
+2026-11-15 10:21:55.087 17287-17287 nativeloader            com.aistudio.linkmesh.qrxvzt         D  Configuring clns-9 for other apk /data/app/~~YzXJIhIssNndzfxcXQdMCA==/com.aistudio.linkmesh.qrxvzt-H-nKJJUruNR_3a1Fq233Cw==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~YzXJIhIssNndzfxcXQdMCA==/com.aistudio.linkmesh.qrxvzt-H-nKJJUruNR_3a1Fq233Cw==/lib/arm64:/data/app/~~YzXJIhIssNndzfxcXQdMCA==/com.aistudio.linkmesh.qrxvzt-H-nKJJUruNR_3a1Fq233Cw==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.aistudio.linkmesh.qrxvzt
+2026-11-15 10:21:55.099 17287-17287 linkmesh.qrxvzt         com.aistudio.linkmesh.qrxvzt         I  AssetManager2(0xb4000070615cba28) locale list changing from [] to [en-GB]
+2026-11-15 10:21:55.113 17287-17287 GraphicsEnvironment     com.aistudio.linkmesh.qrxvzt         V  Currently set values for:
+2026-11-15 10:21:55.113 17287-17287 GraphicsEnvironment     com.aistudio.linkmesh.qrxvzt         V    angle_gl_driver_selection_pkgs=[]
+2026-11-15 10:21:55.113 17287-17287 GraphicsEnvironment     com.aistudio.linkmesh.qrxvzt         V    angle_gl_driver_selection_values=[]
+2026-11-15 10:21:55.113 17287-17287 GraphicsEnvironment     com.aistudio.linkmesh.qrxvzt         V  com.aistudio.linkmesh.qrxvzt is not listed in per-application setting
+2026-11-15 10:21:55.113 17287-17287 GraphicsEnvironment     com.aistudio.linkmesh.qrxvzt         V  ANGLE allowlist from config: 
+2026-11-15 10:21:55.113 17287-17287 GraphicsEnvironment     com.aistudio.linkmesh.qrxvzt         V  com.aistudio.linkmesh.qrxvzt is not listed in ANGLE allowlist or settings, returning default
+2026-11-15 10:21:55.114 17287-17287 GraphicsEnvironment     com.aistudio.linkmesh.qrxvzt         V  Neither updatable production driver nor prerelease driver is supported.
+2026-11-15 10:21:55.120 17287-17287 ResourcesManagerExtImpl com.aistudio.linkmesh.qrxvzt         D  applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:-1
+2026-11-15 10:21:55.151 17287-17287 OplusGraphicsEvent      com.aistudio.linkmesh.qrxvzt         D  OplusGraphicsEventListener create now!
+2026-11-15 10:21:55.152 17287-17287 OplusGraphicsEvent      com.aistudio.linkmesh.qrxvzt         D  addEventListener success!
+2026-11-15 10:21:55.155 17287-17287 [UAH_CLIENT]            com.aistudio.linkmesh.qrxvzt         E  uahInit enter
+2026-11-15 10:21:55.157 17287-17287 linkmesh.qrxvzt         com.aistudio.linkmesh.qrxvzt         W  AIBinder_linkToDeath is being called with a non-null cookie and no onUnlink callback set. This might not be intended. AIBinder_DeathRecipient_setOnUnlinked should be called first.
+2026-11-15 10:21:55.157 17287-17287 [UAH_CLIENT]            com.aistudio.linkmesh.qrxvzt         I  UahGetFeatureStatus enter
+2026-11-15 10:21:55.281 17287-17287 HWUI                    com.aistudio.linkmesh.qrxvzt         I  SupportApps size 0
+2026-11-15 10:21:55.282 17287-17287 ExtensionsLoader        com.aistudio.linkmesh.qrxvzt         D  createInstance(64bit) : createExtendedFactory
+2026-11-15 10:21:55.282 17287-17287 ExtensionsLoader        com.aistudio.linkmesh.qrxvzt         D  Opened libSchedAssistExtImpl.so
+2026-11-15 10:21:55.282 17287-17287 SchedAssist             com.aistudio.linkmesh.qrxvzt         E  open sharedFd failed with error=Permission denied
+2026-11-15 10:21:55.282 17287-17287 SchedAssist             com.aistudio.linkmesh.qrxvzt         E  open sharedFd failed with error=Permission denied
+2026-11-15 10:21:55.282 17287-17287 SchedAssist             com.aistudio.linkmesh.qrxvzt         E  open sharedFd failed with error=Permission denied
+2026-11-15 10:21:55.282 17287-17287 SchedAssist             com.aistudio.linkmesh.qrxvzt         E  open sharedFd failed with error=Permission denied
+2026-11-15 10:21:55.284 17287-17340 ExtensionsLoader        com.aistudio.linkmesh.qrxvzt         D  createInstance(64bit) : createExtendedFactory
+2026-11-15 10:21:55.284 17287-17340 ExtensionsLoader        com.aistudio.linkmesh.qrxvzt         D  Opened libSchedAssistExtImpl.so
+2026-11-15 10:21:55.285 17287-17340 DisplayManager          com.aistudio.linkmesh.qrxvzt         I  Choreographer implicitly registered for the refresh rate.
+2026-11-15 10:21:55.288 17287-17287 linkmesh.qrxvzt         com.aistudio.linkmesh.qrxvzt         I  AssetManager2(0xb4000070081e6028) locale list changing from [] to [en-GB]
+2026-11-15 10:21:55.289 17287-17340 AdrenoGLES-0            com.aistudio.linkmesh.qrxvzt         I  QUALCOMM build                   : b82916be04, I507ba793b7
+                                                                                                    Build Date                       : 08/06/25
+                                                                                                    OpenGL ES Shader Compiler Version: EV031.36.08.34
+                                                                                                    Local Branch                     : 
+                                                                                                    Remote Branch                    : refs/tags/AU_LINUX_ANDROID_LA.VENDOR.1.0.R1.11.00.00.816.269
+                                                                                                    Remote Branch                    : NONE
+                                                                                                    Reconstruct Branch               : NOTHING
+2026-11-15 10:21:55.289 17287-17340 AdrenoGLES-0            com.aistudio.linkmesh.qrxvzt         I  Build Config                     : S P 12.1.1 AArch64
+2026-11-15 10:21:55.289 17287-17340 AdrenoGLES-0            com.aistudio.linkmesh.qrxvzt         I  Driver Path                      : /vendor/lib64/egl/libGLESv2_adreno.so
+2026-11-15 10:21:55.289 17287-17340 AdrenoGLES-0            com.aistudio.linkmesh.qrxvzt         I  Driver Version                   : 0615.100
+2026-11-15 10:21:55.290 17287-17287 ResourcesManagerExtImpl com.aistudio.linkmesh.qrxvzt         D  applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:0
+2026-11-15 10:21:55.293 17287-17340 AdrenoGLES-0            com.aistudio.linkmesh.qrxvzt         I  PFP: 0x01710181, ME: 0x00000000
+2026-11-15 10:21:55.299 17287-17326 ashmem                  com.aistudio.linkmesh.qrxvzt         E  Pinning is deprecated since Android Q. Please use trim or other methods.
+2026-11-15 10:21:55.313 17287-17340 ExtensionsLoader        com.aistudio.linkmesh.qrxvzt         D  createInstance(64bit) : createExtendedFactory
+2026-11-15 10:21:55.314 17287-17340 ExtensionsLoader        com.aistudio.linkmesh.qrxvzt         D  Opened libeglextimpl.so
+2026-11-15 10:21:55.315 17287-17340 PreCache                com.aistudio.linkmesh.qrxvzt         D  [IPreCacheRus]loadRUSConfigs#102 failed to transact: -22 prc:com.aistudio.linkmesh.qrxvzt
+2026-11-15 10:21:55.317 17287-17287 AppCompatDelegate       com.aistudio.linkmesh.qrxvzt         D  Checking for metadata for AppLocalesMetadataHolderService : Service not found
+2026-11-15 10:21:55.319 17287-17287 linkmesh.qrxvzt         com.aistudio.linkmesh.qrxvzt         I  AssetManager2(0xb4000070081e6628) locale list changing from [] to [en-GB]
+2026-11-15 10:21:55.334 17287-17287 oplus.andr...actoryImpl com.aistudio.linkmesh.qrxvzt         I  Unknow feature:IOplusTextViewRTLUtilForUG
+2026-11-15 10:21:55.346 17287-17287 CompatChangeReporter    com.aistudio.linkmesh.qrxvzt         D  Compat change id reported: 377864165; UID 10567; state: ENABLED
+2026-11-15 10:21:55.349 17287-17287 DesktopModeFlags        com.aistudio.linkmesh.qrxvzt         D  Toggle override initialized to: OVERRIDE_UNSET
+2026-11-15 10:21:55.378 17287-17287 OplusPredi...Controller com.aistudio.linkmesh.qrxvzt         E   NoSuchMethodException 
+2026-11-15 10:21:55.378 17287-17287 OplusPredi...Controller com.aistudio.linkmesh.qrxvzt         E   NoSuchMethodException 
+2026-11-15 10:21:55.378 17287-17287 OplusPredi...Controller com.aistudio.linkmesh.qrxvzt         E   NoSuchMethodException 
+2026-11-15 10:21:55.378 17287-17287 OplusPredi...Controller com.aistudio.linkmesh.qrxvzt         D  should not HookOnBackInvokedCallbackEnabled for application com.example.ui.SplashActivity@6f8dfe9 sdk: 36
+2026-11-15 10:21:55.378 17287-17287 OplusPredi...Controller com.aistudio.linkmesh.qrxvzt         D  initPredictiveBackConfig for com.example.ui.SplashActivity@6f8dfe9 initPredictiveBackConfig mShouldInterceptKeyEvent false
+2026-11-15 10:21:55.378 17287-17287 OplusPredi...Controller com.aistudio.linkmesh.qrxvzt         D  should not HookOnBackInvokedCallbackEnabled for application com.example.ui.SplashActivity@6f8dfe9 sdk: 36
+2026-11-15 10:21:55.440 17287-17287 OplusCusto...ionManager com.aistudio.linkmesh.qrxvzt         E  sInstance is null, start a new sInstance
+2026-11-15 10:21:55.479 17287-17287 linkmesh.qrxvzt         com.aistudio.linkmesh.qrxvzt         I  hiddenapi: Accessing hidden method Landroid/view/ViewGroup;->makeOptionalFitsSystemWindows()V (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/appcompat/widget/ViewUtils; (domain=app, TargetSdkVersion=36) using reflection: allowed
+2026-11-15 10:21:55.487 17287-17287 ActivityThread          com.aistudio.linkmesh.qrxvzt         D  ComponentInfo{com.aistudio.linkmesh.qrxvzt/com.example.ui.SplashActivity} checkFinished=false 2
+2026-11-15 10:21:55.488 17287-17287 ResourcesManagerExtImpl com.aistudio.linkmesh.qrxvzt         D  applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:0
+2026-11-15 10:21:55.499 17287-17287 OplusInputMethodUtil    com.aistudio.linkmesh.qrxvzt         D  init sDebug to false, init sDebugIme to false, init sAlwaysOn to false
+2026-11-15 10:21:55.499 17287-17287 OplusInputMethodUtil    com.aistudio.linkmesh.qrxvzt         D  updateDebugToClass InputMethodManager.DEBUG = false
+2026-11-15 10:21:55.499 17287-17287 OplusInputMethodUtil    com.aistudio.linkmesh.qrxvzt         D  updateDebugToClass ImeFocusController.DEBUG = false
+2026-11-15 10:21:55.499 17287-17287 OplusInputMethodUtil    com.aistudio.linkmesh.qrxvzt         D  updateDebugToClass OnBackInvokedDispatcher.DEBUG = false
+2026-11-15 10:21:55.499 17287-17287 OplusInputMethodUtil    com.aistudio.linkmesh.qrxvzt         D  updateDebugToClass InsetsController.DEBUG = false
+2026-11-15 10:21:55.499 17287-17287 OplusInputMethodUtil    com.aistudio.linkmesh.qrxvzt         D  updateDebugToClass BaseInputConnection.DEBUG = false
+2026-11-15 10:21:55.514 17287-17287 WindowManager           com.aistudio.linkmesh.qrxvzt         D  Add to mViews: com.android.internal.policy.DecorView{e81d8e1 I.E...... R.....ID 0,0-0,0 alpha=1.0 viewInfo = }[SplashActivity],pkg= com.aistudio.linkmesh.qrxvzt
+2026-11-15 10:21:55.516 17287-17340 ExtensionsLoader        com.aistudio.linkmesh.qrxvzt         D  createInstance(64bit) : createExtendedFactory
+2026-11-15 10:21:55.517 17287-17340 ExtensionsLoader        com.aistudio.linkmesh.qrxvzt         D  Opened libhwuiextimpl.so
+2026-11-15 10:21:55.517 17287-17340 skia                    com.aistudio.linkmesh.qrxvzt         D  setRusSupported enable 0
+2026-11-15 10:21:55.533 17287-17287 ViewRootImplExtImpl     com.aistudio.linkmesh.qrxvzt         D  onDisplayChanged -1 for VRI android.view.ViewRootImpl@ae2221d
+2026-11-15 10:21:55.541 17287-17287 ResourcesManagerExtImpl com.aistudio.linkmesh.qrxvzt         D  applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:0
+2026-11-15 10:21:55.551 17287-17287 AndroidRuntime          com.aistudio.linkmesh.qrxvzt         D  Shutting down VM
+2026-11-15 10:21:55.552 17287-17287 AndroidRuntime          com.aistudio.linkmesh.qrxvzt         E  FATAL EXCEPTION: main
+                                                                                                    Process: com.aistudio.linkmesh.qrxvzt, PID: 17287
+                                                                                                    android.app.RemoteServiceException$BadForegroundServiceNotificationException: Bad notification(tag=null, id=1001) posted from package com.aistudio.linkmesh.qrxvzt, crashing app(uid=10567, pid=17287): Couldn't create icon StatusBarIcon(icon=Icon(typ=RESOURCE pkg=com.aistudio.linkmesh.qrxvzt id=0x7f0f0000) visible user=0 )
+                                                                                                    	at android.app.ActivityThread.throwRemoteServiceException(ActivityThread.java:2621)
+                                                                                                    	at android.app.ActivityThread.-$$Nest$mthrowRemoteServiceException(ActivityThread.java:0)
+                                                                                                    	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:3033)
+                                                                                                    	at android.os.Handler.dispatchMessage(Handler.java:115)
+                                                                                                    	at android.os.Looper.loopOnce(Looper.java:302)
+                                                                                                    	at android.os.Looper.loop(Looper.java:412)
+                                                                                                    	at android.app.ActivityThread.main(ActivityThread.java:9992)
+                                                                                                    	at java.lang.reflect.Method.invoke(Native Method)
+                                                                                                    	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:613)
+                                                                                                    	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1074)
+2026-11-15 10:21:55.599  3678-7403  OsenseKillAction        system_server                        E  KillAction: find invalid process: com.aistudio.linkmesh.qrxvzt:17287:2
+2026-11-15 10:21:55.640 17287-17287 Process                 com.aistudio.linkmesh.qrxvzt         I  Quit itself,  Pid:17287  StackTrace:com.android.internal.os.RuntimeInit$KillApplicationHandler.uncaughtException:201 java.lang.ThreadGroup.uncaughtException:1098 java.lang.ThreadGroup.uncaughtException:1093 com.android.internal.os.RuntimeInitExtImpl.uncaughtExceptionExt:72 com.android.internal.os.RuntimeInit$LoggingHandler.uncaughtException:138 java.lang.Thread.dispatchUncaughtException:3374 <bottom of call stack> <bottom of call stack> <bottom of call stack> <bottom of call stack> 
+2026-11-15 10:21:55.640 17287-17287 Process                 com.aistudio.linkmesh.qrxvzt         I  Sending signal. PID: 17287 SIG: 9
+2026-11-15 10:21:56.655  3678-7127  OplusAppQu...Controller system_server                        E  notifyStartActivity intent:Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 xflg=0x4 cmp=com.aistudio.linkmesh.qrxvzt/com.example.ui.SplashActivity bnds=[294,1287][540,1557] (has extras) }
+2026-11-15 10:21:56.764 17468-17468 linkmesh.qrxvzt         com.aistudio.linkmesh.qrxvzt         I  Late-enabling -Xcheck:jni
+2026-11-15 10:21:56.807 17468-17468 linkmesh.qrxvzt         com.aistudio.linkmesh.qrxvzt         E  Unknown bits set in runtime_flags: 0x40000000
+2026-11-15 10:21:56.807 17468-17468 linkmesh.qrxvzt         com.aistudio.linkmesh.qrxvzt         I  Using generational CollectorTypeCMC GC.
+2026-11-15 10:21:56.827 17468-17468 nativeloader            com.aistudio.linkmesh.qrxvzt         D  Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+2026-11-15 10:21:56.836 17468-17468 OplusActiv...eadExtImpl com.aistudio.linkmesh.qrxvzt         D  java.lang.NoSuchMethodException: dalvik.system.VMRuntime.SupressionGC [int, int]
+2026-11-15 10:21:56.837 17468-17468 libc                    com.aistudio.linkmesh.qrxvzt         W  Access denied finding property "persist.vendor.sys.activitylog"
+2026-11-15 10:21:56.838 17468-17468 OneTrace                com.aistudio.linkmesh.qrxvzt         I  Mark active for pid=17468? true
+2026-11-15 10:21:56.838 17468-17468 cutils-dev              com.aistudio.linkmesh.qrxvzt         D  otrace_set_tracing_enabled? true tag:0
+2026-11-15 10:21:56.838 17468-17475 cutils-dev              com.aistudio.linkmesh.qrxvzt         D  properties changed in otrace_seq_number_changed!
+2026-11-15 10:21:56.867  3678-3813  OplusThermalStats       system_server                        E  Error getting package info: com.aistudio.linkmesh.qrxvzt
+2026-11-15 10:21:56.870 17468-17481 OplusActivityManager    com.aistudio.linkmesh.qrxvzt         D  get AMS extension: android.os.BinderProxy@351821c
+2026-11-15 10:21:56.873 17468-17481 OplusAppHeapManager     com.aistudio.linkmesh.qrxvzt         D  java.lang.NoSuchMethodException: dalvik.system.VMRuntime.updateProcessValue [int, int, int]
+2026-11-15 10:21:56.874 17468-17481 SurfaceSyncGroup        com.aistudio.linkmesh.qrxvzt         D  preCreateSurfaceSyncGroupTimerThread
+2026-11-15 10:21:56.877 17468-17468 CompactWindowAppManager com.aistudio.linkmesh.qrxvzt         D  initCompactApplicationInfo CompactMode: , NormalMode: 
+2026-11-15 10:21:56.883 17468-17468 Configuration           com.aistudio.linkmesh.qrxvzt         V  Updating configuration, locales updated from [] to [en_GB]
+2026-11-15 10:21:56.884 17468-17468 OplusScrollToTopManager com.aistudio.linkmesh.qrxvzt         D  setIsInWhiteList false
+2026-11-15 10:21:56.886 17468-17468 OplusViewDebugManager   com.aistudio.linkmesh.qrxvzt         D  OplusViewDebugManager Constructor android.view.debug.OplusViewDebugManager@2ddb5ab [mHasViewDebugProperty true] [mHasMsgDebugProperty false] [DEBUG false] [EXTRAINFOENABLE false] [LIGHT_OS false]
+2026-11-15 10:21:56.903 17468-17468 libc                    com.aistudio.linkmesh.qrxvzt         W  Access denied finding property "ro.odm.prev.product.name"
+2026-11-15 10:21:56.948 26586-26586 Icon                    com.android.systemui                 E  Unable to load resource 0x7f0f0000 from pkg=com.aistudio.linkmesh.qrxvzt
+                                                                                                    android.content.res.Resources$NotFoundException: Drawable com.aistudio.linkmesh.qrxvzt:mipmap/ic_launcher with resource ID #0x7f0f0000
+                                                                                                    Caused by: android.content.res.Resources$NotFoundException: File res/mipmap-anydpi-v26/ic_launcher.xml from drawable resource ID #0x7f0f0000
+                                                                                                    	at android.content.res.ResourcesImpl.loadDrawableForCookie(ResourcesImpl.java:1165)
+                                                                                                    	at android.content.res.ResourcesImpl.loadDrawable(ResourcesImpl.java:910)
+                                                                                                    	at android.content.res.Resources.loadDrawable(Resources.java:1070)
+                                                                                                    	at android.content.res.Resources.getDrawableForDensity(Resources.java:1060)
+                                                                                                    	at android.content.res.Resources.getDrawable(Resources.java:997)
+                                                                                                    	at android.graphics.drawable.Icon.loadDrawableInner(Icon.java:484)
+                                                                                                    	at android.graphics.drawable.Icon.loadDrawable(Icon.java:373)
+                                                                                                    	at android.graphics.drawable.Icon.loadDrawableAsUser(Icon.java:591)
+                                                                                                    	at com.android.systemui.statusbar.StatusBarIconView.getIcon(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:73)
+                                                                                                    	at com.android.systemui.statusbar.StatusBarIconView.updateDrawable(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:18)
+                                                                                                    	at com.android.systemui.statusbar.StatusBarIconView.set(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:123)
+                                                                                                    	at com.android.systemui.statusbar.notification.icon.IconManager.setIcon(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:92)
+                                                                                                    	at com.android.systemui.statusbar.notification.icon.IconManager.createIcons(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:100)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.inflation.NotificationRowBinderImpl.inflateViews(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:41)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.NotifInflaterImpl.inflateViewsImpl(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:10)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.NotifInflaterImpl.inflateViews(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:6)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.coordinator.PreparationCoordinator.inflateEntry(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:44)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.coordinator.PreparationCoordinator.inflateRequiredNotifViews(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:167)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.coordinator.PreparationCoordinator$$ExternalSyntheticLambda1.onBeforeFinalizeFilter(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:122)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.ShadeListBuilder$$ExternalSyntheticLambda11.accept(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:10)
+                                                                                                    	at com.android.systemui.util.NamedListenerSet.forEachTraced(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:13)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.ShadeListBuilder.$r8$lambda$l4PwF27vkvsssdGTFjxwGcU4jjs(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:179)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.ShadeListBuilder$$ExternalSyntheticLambda10.run(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:3)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.NotifPipelineChoreographerImpl$frameCallback$1.doFrame(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:41)
+                                                                                                    	at android.view.Choreographer$CallbackRecord.run(Choreographer.java:1850)
+                                                                                                    	at android.view.Choreographer$CallbackRecord.run(Choreographer.java:1861)
+                                                                                                    	at android.view.Choreographer.doCallbacks(Choreographer.java:1373)
+                                                                                                    	at android.view.Choreographer.doFrame(Choreographer.java:1225)
+2026-11-15 10:21:56.948 26586-26586 Icon                    com.android.systemui                 E  	at android.view.Choreographer$FrameDisplayEventReceiver.run(Choreographer.java:1835)
+                                                                                                    	at android.os.Handler.handleCallback(Handler.java:1027)
+                                                                                                    	at android.os.Handler.dispatchMessage(Handler.java:108)
+                                                                                                    	at android.os.Looper.loopOnce(Looper.java:302)
+                                                                                                    	at android.os.Looper.loop(Looper.java:412)
+                                                                                                    	at android.app.ActivityThread.main(ActivityThread.java:9992)
+                                                                                                    	at java.lang.reflect.Method.invoke(Native Method)
+                                                                                                    	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:613)
+                                                                                                    	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1074)
+                                                                                                    Caused by: android.content.res.Resources$NotFoundException: Drawable com.aistudio.linkmesh.qrxvzt:drawable/ic_launcher_background with resource ID #0x7f0700a0
+                                                                                                    Caused by: android.content.res.Resources$NotFoundException: File res/drawable/ic_launcher_background.xml from drawable resource ID #0x7f0700a0
+                                                                                                    	at android.content.res.ResourcesImpl.loadDrawableForCookie(ResourcesImpl.java:1165)
+                                                                                                    	at android.content.res.ResourcesImpl.loadDrawable(ResourcesImpl.java:910)
+                                                                                                    	at android.content.res.Resources.loadDrawable(Resources.java:1070)
+                                                                                                    	at android.content.res.TypedArray.getDrawableForDensity(TypedArray.java:1027)
+                                                                                                    	at android.graphics.drawable.AdaptiveIconDrawable.updateLayerFromTypedArray(AdaptiveIconDrawable.java:590)
+                                                                                                    	at android.graphics.drawable.AdaptiveIconDrawable.inflateLayers(AdaptiveIconDrawable.java:554)
+                                                                                                    	at android.graphics.drawable.AdaptiveIconDrawable.inflate(AdaptiveIconDrawable.java:270)
+                                                                                                    	at android.graphics.drawable.DrawableInflater.inflateFromXmlForDensity(DrawableInflater.java:141)
+                                                                                                    	at android.graphics.drawable.Drawable.createFromXmlInnerForDensity(Drawable.java:1395)
+                                                                                                    	at android.graphics.drawable.Drawable.createFromXmlForDensity(Drawable.java:1356)
+                                                                                                    	at android.content.res.ResourcesImpl.loadXmlDrawable(ResourcesImpl.java:1197)
+                                                                                                    	at android.content.res.ResourcesImpl.loadDrawableForCookie(ResourcesImpl.java:1129)
+                                                                                                    	at android.content.res.ResourcesImpl.loadDrawable(ResourcesImpl.java:910)
+                                                                                                    	at android.content.res.Resources.loadDrawable(Resources.java:1070)
+                                                                                                    	at android.content.res.Resources.getDrawableForDensity(Resources.java:1060)
+                                                                                                    	at android.content.res.Resources.getDrawable(Resources.java:997)
+                                                                                                    	at android.graphics.drawable.Icon.loadDrawableInner(Icon.java:484)
+                                                                                                    	at android.graphics.drawable.Icon.loadDrawable(Icon.java:373)
+                                                                                                    	at android.graphics.drawable.Icon.loadDrawableAsUser(Icon.java:591)
+                                                                                                    	at com.android.systemui.statusbar.StatusBarIconView.getIcon(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:73)
+                                                                                                    	at com.android.systemui.statusbar.StatusBarIconView.updateDrawable(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:18)
+                                                                                                    	at com.android.systemui.statusbar.StatusBarIconView.set(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:123)
+                                                                                                    	at com.android.systemui.statusbar.notification.icon.IconManager.setIcon(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:92)
+                                                                                                    	at com.android.systemui.statusbar.notification.icon.IconManager.createIcons(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:100)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.inflation.NotificationRowBinderImpl.inflateViews(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:41)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.NotifInflaterImpl.inflateViewsImpl(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:10)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.NotifInflaterImpl.inflateViews(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:6)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.coordinator.PreparationCoordinator.inflateEntry(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:44)
+2026-11-15 10:21:56.953 26586-26586 Icon                    com.android.systemui                 E  Unable to load resource 0x7f0f0000 from pkg=com.aistudio.linkmesh.qrxvzt
+                                                                                                    android.content.res.Resources$NotFoundException: Drawable com.aistudio.linkmesh.qrxvzt:mipmap/ic_launcher with resource ID #0x7f0f0000
+                                                                                                    Caused by: android.content.res.Resources$NotFoundException: File res/mipmap-anydpi-v26/ic_launcher.xml from drawable resource ID #0x7f0f0000
+                                                                                                    	at android.content.res.ResourcesImpl.loadDrawableForCookie(ResourcesImpl.java:1165)
+                                                                                                    	at android.content.res.ResourcesImpl.loadDrawable(ResourcesImpl.java:910)
+                                                                                                    	at android.content.res.Resources.loadDrawable(Resources.java:1070)
+                                                                                                    	at android.content.res.Resources.getDrawableForDensity(Resources.java:1060)
+                                                                                                    	at android.content.res.Resources.getDrawable(Resources.java:997)
+                                                                                                    	at android.graphics.drawable.Icon.loadDrawableInner(Icon.java:484)
+                                                                                                    	at android.graphics.drawable.Icon.loadDrawable(Icon.java:373)
+                                                                                                    	at android.graphics.drawable.Icon.loadDrawableAsUser(Icon.java:591)
+                                                                                                    	at com.oplus.systemui.statusbar.OplusStatusBarIconViewExImpl.reloadIconFromContext(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:40)
+                                                                                                    	at com.android.systemui.statusbar.StatusBarIconView.getIcon(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:87)
+                                                                                                    	at com.android.systemui.statusbar.StatusBarIconView.updateDrawable(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:18)
+                                                                                                    	at com.android.systemui.statusbar.StatusBarIconView.set(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:123)
+                                                                                                    	at com.android.systemui.statusbar.notification.icon.IconManager.setIcon(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:92)
+                                                                                                    	at com.android.systemui.statusbar.notification.icon.IconManager.createIcons(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:100)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.inflation.NotificationRowBinderImpl.inflateViews(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:41)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.NotifInflaterImpl.inflateViewsImpl(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:10)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.NotifInflaterImpl.inflateViews(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:6)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.coordinator.PreparationCoordinator.inflateEntry(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:44)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.coordinator.PreparationCoordinator.inflateRequiredNotifViews(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:167)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.coordinator.PreparationCoordinator$$ExternalSyntheticLambda1.onBeforeFinalizeFilter(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:122)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.ShadeListBuilder$$ExternalSyntheticLambda11.accept(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:10)
+                                                                                                    	at com.android.systemui.util.NamedListenerSet.forEachTraced(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:13)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.ShadeListBuilder.$r8$lambda$l4PwF27vkvsssdGTFjxwGcU4jjs(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:179)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.ShadeListBuilder$$ExternalSyntheticLambda10.run(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:3)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.NotifPipelineChoreographerImpl$frameCallback$1.doFrame(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:41)
+                                                                                                    	at android.view.Choreographer$CallbackRecord.run(Choreographer.java:1850)
+2026-11-15 10:21:56.954 26586-26586 Icon                    com.android.systemui                 E  	at android.view.Choreographer$CallbackRecord.run(Choreographer.java:1861)
+                                                                                                    	at android.view.Choreographer.doCallbacks(Choreographer.java:1373)
+                                                                                                    	at android.view.Choreographer.doFrame(Choreographer.java:1225)
+                                                                                                    	at android.view.Choreographer$FrameDisplayEventReceiver.run(Choreographer.java:1835)
+                                                                                                    	at android.os.Handler.handleCallback(Handler.java:1027)
+                                                                                                    	at android.os.Handler.dispatchMessage(Handler.java:108)
+                                                                                                    	at android.os.Looper.loopOnce(Looper.java:302)
+                                                                                                    	at android.os.Looper.loop(Looper.java:412)
+                                                                                                    	at android.app.ActivityThread.main(ActivityThread.java:9992)
+                                                                                                    	at java.lang.reflect.Method.invoke(Native Method)
+                                                                                                    	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:613)
+                                                                                                    	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1074)
+                                                                                                    Caused by: android.content.res.Resources$NotFoundException: Drawable com.aistudio.linkmesh.qrxvzt:drawable/ic_launcher_background with resource ID #0x7f0700a0
+                                                                                                    Caused by: android.content.res.Resources$NotFoundException: File res/drawable/ic_launcher_background.xml from drawable resource ID #0x7f0700a0
+                                                                                                    	at android.content.res.ResourcesImpl.loadDrawableForCookie(ResourcesImpl.java:1165)
+                                                                                                    	at android.content.res.ResourcesImpl.loadDrawable(ResourcesImpl.java:910)
+                                                                                                    	at android.content.res.Resources.loadDrawable(Resources.java:1070)
+                                                                                                    	at android.content.res.TypedArray.getDrawableForDensity(TypedArray.java:1027)
+                                                                                                    	at android.graphics.drawable.AdaptiveIconDrawable.updateLayerFromTypedArray(AdaptiveIconDrawable.java:590)
+                                                                                                    	at android.graphics.drawable.AdaptiveIconDrawable.inflateLayers(AdaptiveIconDrawable.java:554)
+                                                                                                    	at android.graphics.drawable.AdaptiveIconDrawable.inflate(AdaptiveIconDrawable.java:270)
+                                                                                                    	at android.graphics.drawable.DrawableInflater.inflateFromXmlForDensity(DrawableInflater.java:141)
+                                                                                                    	at android.graphics.drawable.Drawable.createFromXmlInnerForDensity(Drawable.java:1395)
+                                                                                                    	at android.graphics.drawable.Drawable.createFromXmlForDensity(Drawable.java:1356)
+                                                                                                    	at android.content.res.ResourcesImpl.loadXmlDrawable(ResourcesImpl.java:1197)
+                                                                                                    	at android.content.res.ResourcesImpl.loadDrawableForCookie(ResourcesImpl.java:1129)
+                                                                                                    	at android.content.res.ResourcesImpl.loadDrawable(ResourcesImpl.java:910)
+                                                                                                    	at android.content.res.Resources.loadDrawable(Resources.java:1070)
+                                                                                                    	at android.content.res.Resources.getDrawableForDensity(Resources.java:1060)
+                                                                                                    	at android.content.res.Resources.getDrawable(Resources.java:997)
+                                                                                                    	at android.graphics.drawable.Icon.loadDrawableInner(Icon.java:484)
+                                                                                                    	at android.graphics.drawable.Icon.loadDrawable(Icon.java:373)
+                                                                                                    	at android.graphics.drawable.Icon.loadDrawableAsUser(Icon.java:591)
+                                                                                                    	at com.oplus.systemui.statusbar.OplusStatusBarIconViewExImpl.reloadIconFromContext(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:40)
+                                                                                                    	at com.android.systemui.statusbar.StatusBarIconView.getIcon(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:87)
+                                                                                                    	at com.android.systemui.statusbar.StatusBarIconView.updateDrawable(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:18)
+                                                                                                    	at com.android.systemui.statusbar.StatusBarIconView.set(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:123)
+                                                                                                    	at com.android.systemui.statusbar.notification.icon.IconManager.setIcon(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:92)
+                                                                                                    	at com.android.systemui.statusbar.notification.icon.IconManager.createIcons(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:100)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.inflation.NotificationRowBinderImpl.inflateViews(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:41)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.NotifInflaterImpl.inflateViewsImpl(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:10)
+2026-11-15 10:21:57.054 17468-17468 nativeloader            com.aistudio.linkmesh.qrxvzt         D  Configuring clns-9 for other apk /data/app/~~YzXJIhIssNndzfxcXQdMCA==/com.aistudio.linkmesh.qrxvzt-H-nKJJUruNR_3a1Fq233Cw==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~YzXJIhIssNndzfxcXQdMCA==/com.aistudio.linkmesh.qrxvzt-H-nKJJUruNR_3a1Fq233Cw==/lib/arm64:/data/app/~~YzXJIhIssNndzfxcXQdMCA==/com.aistudio.linkmesh.qrxvzt-H-nKJJUruNR_3a1Fq233Cw==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.aistudio.linkmesh.qrxvzt
+2026-11-15 10:21:57.061 17468-17468 linkmesh.qrxvzt         com.aistudio.linkmesh.qrxvzt         I  AssetManager2(0xb4000070615cba28) locale list changing from [] to [en-GB]
+2026-11-15 10:21:57.074 17468-17468 GraphicsEnvironment     com.aistudio.linkmesh.qrxvzt         V  Currently set values for:
+2026-11-15 10:21:57.074 17468-17468 GraphicsEnvironment     com.aistudio.linkmesh.qrxvzt         V    angle_gl_driver_selection_pkgs=[]
+2026-11-15 10:21:57.074 17468-17468 GraphicsEnvironment     com.aistudio.linkmesh.qrxvzt         V    angle_gl_driver_selection_values=[]
+2026-11-15 10:21:57.074 17468-17468 GraphicsEnvironment     com.aistudio.linkmesh.qrxvzt         V  com.aistudio.linkmesh.qrxvzt is not listed in per-application setting
+2026-11-15 10:21:57.075 17468-17468 GraphicsEnvironment     com.aistudio.linkmesh.qrxvzt         V  ANGLE allowlist from config: 
+2026-11-15 10:21:57.075 17468-17468 GraphicsEnvironment     com.aistudio.linkmesh.qrxvzt         V  com.aistudio.linkmesh.qrxvzt is not listed in ANGLE allowlist or settings, returning default
+2026-11-15 10:21:57.075 17468-17468 GraphicsEnvironment     com.aistudio.linkmesh.qrxvzt         V  Neither updatable production driver nor prerelease driver is supported.
+2026-11-15 10:21:57.082 17468-17468 ResourcesManagerExtImpl com.aistudio.linkmesh.qrxvzt         D  applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:-1
+2026-11-15 10:21:57.113 17468-17468 OplusGraphicsEvent      com.aistudio.linkmesh.qrxvzt         D  OplusGraphicsEventListener create now!
+2026-11-15 10:21:57.114 17468-17468 OplusGraphicsEvent      com.aistudio.linkmesh.qrxvzt         D  addEventListener success!
+2026-11-15 10:21:57.116 17468-17468 [UAH_CLIENT]            com.aistudio.linkmesh.qrxvzt         E  uahInit enter
+2026-11-15 10:21:57.117 17468-17468 linkmesh.qrxvzt         com.aistudio.linkmesh.qrxvzt         W  AIBinder_linkToDeath is being called with a non-null cookie and no onUnlink callback set. This might not be intended. AIBinder_DeathRecipient_setOnUnlinked should be called first.
+2026-11-15 10:21:57.118 17468-17468 [UAH_CLIENT]            com.aistudio.linkmesh.qrxvzt         I  UahGetFeatureStatus enter
+2026-11-15 10:21:57.199 17468-17468 HWUI                    com.aistudio.linkmesh.qrxvzt         I  SupportApps size 0
+2026-11-15 10:21:57.199 17468-17468 ExtensionsLoader        com.aistudio.linkmesh.qrxvzt         D  createInstance(64bit) : createExtendedFactory
+2026-11-15 10:21:57.199 17468-17468 ExtensionsLoader        com.aistudio.linkmesh.qrxvzt         D  Opened libSchedAssistExtImpl.so
+2026-11-15 10:21:57.200 17468-17468 SchedAssist             com.aistudio.linkmesh.qrxvzt         E  open sharedFd failed with error=Permission denied
+2026-11-15 10:21:57.200 17468-17468 SchedAssist             com.aistudio.linkmesh.qrxvzt         E  open sharedFd failed with error=Permission denied
+2026-11-15 10:21:57.200 17468-17468 SchedAssist             com.aistudio.linkmesh.qrxvzt         E  open sharedFd failed with error=Permission denied
+2026-11-15 10:21:57.200 17468-17468 SchedAssist             com.aistudio.linkmesh.qrxvzt         E  open sharedFd failed with error=Permission denied
+2026-11-15 10:21:57.200 17468-17493 ashmem                  com.aistudio.linkmesh.qrxvzt         E  Pinning is deprecated since Android Q. Please use trim or other methods.
+2026-11-15 10:21:57.202 17468-17497 ExtensionsLoader        com.aistudio.linkmesh.qrxvzt         D  createInstance(64bit) : createExtendedFactory
+2026-11-15 10:21:57.203 17468-17497 ExtensionsLoader        com.aistudio.linkmesh.qrxvzt         D  Opened libSchedAssistExtImpl.so
+2026-11-15 10:21:57.203 17468-17497 DisplayManager          com.aistudio.linkmesh.qrxvzt         I  Choreographer implicitly registered for the refresh rate.
+2026-11-15 10:21:57.206 17468-17468 linkmesh.qrxvzt         com.aistudio.linkmesh.qrxvzt         I  AssetManager2(0xb4000070091c1028) locale list changing from [] to [en-GB]
+2026-11-15 10:21:57.207 17468-17497 AdrenoGLES-0            com.aistudio.linkmesh.qrxvzt         I  QUALCOMM build                   : b82916be04, I507ba793b7
+                                                                                                    Build Date                       : 08/06/25
+                                                                                                    OpenGL ES Shader Compiler Version: EV031.36.08.34
+                                                                                                    Local Branch                     : 
+                                                                                                    Remote Branch                    : refs/tags/AU_LINUX_ANDROID_LA.VENDOR.1.0.R1.11.00.00.816.269
+                                                                                                    Remote Branch                    : NONE
+                                                                                                    Reconstruct Branch               : NOTHING
+2026-11-15 10:21:57.207 17468-17497 AdrenoGLES-0            com.aistudio.linkmesh.qrxvzt         I  Build Config                     : S P 12.1.1 AArch64
+2026-11-15 10:21:57.207 17468-17497 AdrenoGLES-0            com.aistudio.linkmesh.qrxvzt         I  Driver Path                      : /vendor/lib64/egl/libGLESv2_adreno.so
+2026-11-15 10:21:57.207 17468-17497 AdrenoGLES-0            com.aistudio.linkmesh.qrxvzt         I  Driver Version                   : 0615.100
+2026-11-15 10:21:57.208 17468-17468 ResourcesManagerExtImpl com.aistudio.linkmesh.qrxvzt         D  applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:0
+2026-11-15 10:21:57.211 17468-17497 AdrenoGLES-0            com.aistudio.linkmesh.qrxvzt         I  PFP: 0x01710181, ME: 0x00000000
+2026-11-15 10:21:57.229 17468-17497 ExtensionsLoader        com.aistudio.linkmesh.qrxvzt         D  createInstance(64bit) : createExtendedFactory
+2026-11-15 10:21:57.230 17468-17497 ExtensionsLoader        com.aistudio.linkmesh.qrxvzt         D  Opened libeglextimpl.so
+2026-11-15 10:21:57.230 17468-17497 PreCache                com.aistudio.linkmesh.qrxvzt         D  [IPreCacheRus]loadRUSConfigs#102 failed to transact: -22 prc:com.aistudio.linkmesh.qrxvzt
+2026-11-15 10:21:57.234 17468-17468 AppCompatDelegate       com.aistudio.linkmesh.qrxvzt         D  Checking for metadata for AppLocalesMetadataHolderService : Service not found
+2026-11-15 10:21:57.236 17468-17468 linkmesh.qrxvzt         com.aistudio.linkmesh.qrxvzt         I  AssetManager2(0xb4000070091c1628) locale list changing from [] to [en-GB]
+2026-11-15 10:21:57.247 17468-17468 oplus.andr...actoryImpl com.aistudio.linkmesh.qrxvzt         I  Unknow feature:IOplusTextViewRTLUtilForUG
+2026-11-15 10:21:57.258 17468-17468 CompatChangeReporter    com.aistudio.linkmesh.qrxvzt         D  Compat change id reported: 377864165; UID 10567; state: ENABLED
+2026-11-15 10:21:57.259 17468-17468 DesktopModeFlags        com.aistudio.linkmesh.qrxvzt         D  Toggle override initialized to: OVERRIDE_UNSET
+2026-11-15 10:21:57.281 17468-17468 OplusPredi...Controller com.aistudio.linkmesh.qrxvzt         E   NoSuchMethodException 
+2026-11-15 10:21:57.282 17468-17468 OplusPredi...Controller com.aistudio.linkmesh.qrxvzt         E   NoSuchMethodException 
+2026-11-15 10:21:57.282 17468-17468 OplusPredi...Controller com.aistudio.linkmesh.qrxvzt         E   NoSuchMethodException 
+2026-11-15 10:21:57.282 17468-17468 OplusPredi...Controller com.aistudio.linkmesh.qrxvzt         D  should not HookOnBackInvokedCallbackEnabled for application com.example.ui.SplashActivity@6f8dfe9 sdk: 36
+2026-11-15 10:21:57.282 17468-17468 OplusPredi...Controller com.aistudio.linkmesh.qrxvzt         D  initPredictiveBackConfig for com.example.ui.SplashActivity@6f8dfe9 initPredictiveBackConfig mShouldInterceptKeyEvent false
+2026-11-15 10:21:57.282 17468-17468 OplusPredi...Controller com.aistudio.linkmesh.qrxvzt         D  should not HookOnBackInvokedCallbackEnabled for application com.example.ui.SplashActivity@6f8dfe9 sdk: 36
+2026-11-15 10:21:57.333 17468-17468 OplusCusto...ionManager com.aistudio.linkmesh.qrxvzt         E  sInstance is null, start a new sInstance
+2026-11-15 10:21:57.367 17468-17468 linkmesh.qrxvzt         com.aistudio.linkmesh.qrxvzt         I  hiddenapi: Accessing hidden method Landroid/view/ViewGroup;->makeOptionalFitsSystemWindows()V (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/appcompat/widget/ViewUtils; (domain=app, TargetSdkVersion=36) using reflection: allowed
+2026-11-15 10:21:57.374 17468-17468 ActivityThread          com.aistudio.linkmesh.qrxvzt         D  ComponentInfo{com.aistudio.linkmesh.qrxvzt/com.example.ui.SplashActivity} checkFinished=false 2
+2026-11-15 10:21:57.375 17468-17468 ResourcesManagerExtImpl com.aistudio.linkmesh.qrxvzt         D  applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:0
+2026-11-15 10:21:57.383 17468-17468 OplusInputMethodUtil    com.aistudio.linkmesh.qrxvzt         D  init sDebug to false, init sDebugIme to false, init sAlwaysOn to false
+2026-11-15 10:21:57.384 17468-17468 OplusInputMethodUtil    com.aistudio.linkmesh.qrxvzt         D  updateDebugToClass InputMethodManager.DEBUG = false
+2026-11-15 10:21:57.384 17468-17468 OplusInputMethodUtil    com.aistudio.linkmesh.qrxvzt         D  updateDebugToClass ImeFocusController.DEBUG = false
+2026-11-15 10:21:57.384 17468-17468 OplusInputMethodUtil    com.aistudio.linkmesh.qrxvzt         D  updateDebugToClass OnBackInvokedDispatcher.DEBUG = false
+2026-11-15 10:21:57.384 17468-17468 OplusInputMethodUtil    com.aistudio.linkmesh.qrxvzt         D  updateDebugToClass InsetsController.DEBUG = false
+2026-11-15 10:21:57.384 17468-17468 OplusInputMethodUtil    com.aistudio.linkmesh.qrxvzt         D  updateDebugToClass BaseInputConnection.DEBUG = false
+2026-11-15 10:21:57.395 17468-17468 WindowManager           com.aistudio.linkmesh.qrxvzt         D  Add to mViews: com.android.internal.policy.DecorView{e81d8e1 I.E...... R.....ID 0,0-0,0 alpha=1.0 viewInfo = }[SplashActivity],pkg= com.aistudio.linkmesh.qrxvzt
+2026-11-15 10:21:57.397 17468-17497 ExtensionsLoader        com.aistudio.linkmesh.qrxvzt         D  createInstance(64bit) : createExtendedFactory
+2026-11-15 10:21:57.398 17468-17497 ExtensionsLoader        com.aistudio.linkmesh.qrxvzt         D  Opened libhwuiextimpl.so
+2026-11-15 10:21:57.398 17468-17497 skia                    com.aistudio.linkmesh.qrxvzt         D  setRusSupported enable 0
+2026-11-15 10:21:57.412 17468-17468 ViewRootImplExtImpl     com.aistudio.linkmesh.qrxvzt         D  onDisplayChanged -1 for VRI android.view.ViewRootImpl@ae2221d
+2026-11-15 10:21:57.416 17468-17468 ResourcesManagerExtImpl com.aistudio.linkmesh.qrxvzt         D  applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:0
+2026-11-15 10:21:58.809 17468-17468 AndroidRuntime          com.aistudio.linkmesh.qrxvzt         D  Shutting down VM
+2026-11-15 10:21:58.810 17468-17468 AndroidRuntime          com.aistudio.linkmesh.qrxvzt         E  FATAL EXCEPTION: main
+                                                                                                    Process: com.aistudio.linkmesh.qrxvzt, PID: 17468
+                                                                                                    android.app.RemoteServiceException$BadForegroundServiceNotificationException: Bad notification(tag=null, id=1001) posted from package com.aistudio.linkmesh.qrxvzt, crashing app(uid=10567, pid=17468): Couldn't create icon StatusBarIcon(icon=Icon(typ=RESOURCE pkg=com.aistudio.linkmesh.qrxvzt id=0x7f0f0000) visible user=0 )
+                                                                                                    	at android.app.ActivityThread.throwRemoteServiceException(ActivityThread.java:2621)
+                                                                                                    	at android.app.ActivityThread.-$$Nest$mthrowRemoteServiceException(ActivityThread.java:0)
+                                                                                                    	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:3033)
+                                                                                                    	at android.os.Handler.dispatchMessage(Handler.java:115)
+                                                                                                    	at android.os.Looper.loopOnce(Looper.java:302)
+                                                                                                    	at android.os.Looper.loop(Looper.java:412)
+                                                                                                    	at android.app.ActivityThread.main(ActivityThread.java:9992)
+                                                                                                    	at java.lang.reflect.Method.invoke(Native Method)
+                                                                                                    	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:613)
+                                                                                                    	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1074)
+2026-11-15 10:21:58.853  3678-7403  OsenseKillAction        system_server                        E  KillAction: find invalid process: com.aistudio.linkmesh.qrxvzt:17468:2
+2026-11-15 10:21:58.895 17468-17468 Process                 com.aistudio.linkmesh.qrxvzt         I  Quit itself,  Pid:17468  StackTrace:com.android.internal.os.RuntimeInit$KillApplicationHandler.uncaughtException:201 java.lang.ThreadGroup.uncaughtException:1098 java.lang.ThreadGroup.uncaughtException:1093 com.android.internal.os.RuntimeInitExtImpl.uncaughtExceptionExt:72 com.android.internal.os.RuntimeInit$LoggingHandler.uncaughtException:138 java.lang.Thread.dispatchUncaughtException:3374 <bottom of call stack> <bottom of call stack> <bottom of call stack> <bottom of call stack> 
+2026-11-15 10:21:58.896 17468-17468 Process                 com.aistudio.linkmesh.qrxvzt         I  Sending signal. PID: 17468 SIG: 9
+2026-11-15 10:21:59.141 26586-26586 Icon                    com.android.systemui                 E  Unable to load resource 0x7f0f0000 from pkg=com.aistudio.linkmesh.qrxvzt
+                                                                                                    android.content.res.Resources$NotFoundException: Drawable com.aistudio.linkmesh.qrxvzt:mipmap/ic_launcher with resource ID #0x7f0f0000
+                                                                                                    Caused by: android.content.res.Resources$NotFoundException: File res/mipmap-anydpi-v26/ic_launcher.xml from drawable resource ID #0x7f0f0000
+                                                                                                    	at android.content.res.ResourcesImpl.loadDrawableForCookie(ResourcesImpl.java:1165)
+                                                                                                    	at android.content.res.ResourcesImpl.loadDrawable(ResourcesImpl.java:910)
+                                                                                                    	at android.content.res.Resources.loadDrawable(Resources.java:1070)
+                                                                                                    	at android.content.res.Resources.getDrawableForDensity(Resources.java:1060)
+                                                                                                    	at android.content.res.Resources.getDrawable(Resources.java:997)
+                                                                                                    	at android.graphics.drawable.Icon.loadDrawableInner(Icon.java:484)
+                                                                                                    	at android.graphics.drawable.Icon.loadDrawable(Icon.java:373)
+                                                                                                    	at android.graphics.drawable.Icon.loadDrawableAsUser(Icon.java:591)
+                                                                                                    	at com.android.systemui.statusbar.StatusBarIconView.getIcon(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:73)
+                                                                                                    	at com.android.systemui.statusbar.StatusBarIconView.updateDrawable(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:18)
+                                                                                                    	at com.android.systemui.statusbar.StatusBarIconView.set(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:123)
+                                                                                                    	at com.android.systemui.statusbar.notification.icon.IconManager.setIcon(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:92)
+                                                                                                    	at com.android.systemui.statusbar.notification.icon.IconManager.createIcons(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:100)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.inflation.NotificationRowBinderImpl.inflateViews(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:41)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.NotifInflaterImpl.inflateViewsImpl(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:10)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.NotifInflaterImpl.inflateViews(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:6)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.coordinator.PreparationCoordinator.inflateEntry(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:44)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.coordinator.PreparationCoordinator.inflateRequiredNotifViews(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:167)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.coordinator.PreparationCoordinator$$ExternalSyntheticLambda1.onBeforeFinalizeFilter(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:122)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.ShadeListBuilder$$ExternalSyntheticLambda11.accept(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:10)
+                                                                                                    	at com.android.systemui.util.NamedListenerSet.forEachTraced(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:13)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.ShadeListBuilder.$r8$lambda$l4PwF27vkvsssdGTFjxwGcU4jjs(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:179)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.ShadeListBuilder$$ExternalSyntheticLambda10.run(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:3)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.NotifPipelineChoreographerImpl$frameCallback$1.doFrame(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:41)
+                                                                                                    	at android.view.Choreographer$CallbackRecord.run(Choreographer.java:1850)
+                                                                                                    	at android.view.Choreographer$CallbackRecord.run(Choreographer.java:1861)
+                                                                                                    	at android.view.Choreographer.doCallbacks(Choreographer.java:1373)
+                                                                                                    	at android.view.Choreographer.doFrame(Choreographer.java:1225)
+2026-11-15 10:21:59.142 26586-26586 Icon                    com.android.systemui                 E  	at android.view.Choreographer$FrameDisplayEventReceiver.run(Choreographer.java:1835)
+                                                                                                    	at android.os.Handler.handleCallback(Handler.java:1027)
+                                                                                                    	at android.os.Handler.dispatchMessage(Handler.java:108)
+                                                                                                    	at android.os.Looper.loopOnce(Looper.java:302)
+                                                                                                    	at android.os.Looper.loop(Looper.java:412)
+                                                                                                    	at android.app.ActivityThread.main(ActivityThread.java:9992)
+                                                                                                    	at java.lang.reflect.Method.invoke(Native Method)
+                                                                                                    	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:613)
+                                                                                                    	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1074)
+                                                                                                    Caused by: android.content.res.Resources$NotFoundException: Drawable com.aistudio.linkmesh.qrxvzt:drawable/ic_launcher_background with resource ID #0x7f0700a0
+                                                                                                    Caused by: android.content.res.Resources$NotFoundException: File res/drawable/ic_launcher_background.xml from drawable resource ID #0x7f0700a0
+                                                                                                    	at android.content.res.ResourcesImpl.loadDrawableForCookie(ResourcesImpl.java:1165)
+                                                                                                    	at android.content.res.ResourcesImpl.loadDrawable(ResourcesImpl.java:910)
+                                                                                                    	at android.content.res.Resources.loadDrawable(Resources.java:1070)
+                                                                                                    	at android.content.res.TypedArray.getDrawableForDensity(TypedArray.java:1027)
+                                                                                                    	at android.graphics.drawable.AdaptiveIconDrawable.updateLayerFromTypedArray(AdaptiveIconDrawable.java:590)
+                                                                                                    	at android.graphics.drawable.AdaptiveIconDrawable.inflateLayers(AdaptiveIconDrawable.java:554)
+                                                                                                    	at android.graphics.drawable.AdaptiveIconDrawable.inflate(AdaptiveIconDrawable.java:270)
+                                                                                                    	at android.graphics.drawable.DrawableInflater.inflateFromXmlForDensity(DrawableInflater.java:141)
+                                                                                                    	at android.graphics.drawable.Drawable.createFromXmlInnerForDensity(Drawable.java:1395)
+                                                                                                    	at android.graphics.drawable.Drawable.createFromXmlForDensity(Drawable.java:1356)
+                                                                                                    	at android.content.res.ResourcesImpl.loadXmlDrawable(ResourcesImpl.java:1197)
+                                                                                                    	at android.content.res.ResourcesImpl.loadDrawableForCookie(ResourcesImpl.java:1129)
+                                                                                                    	at android.content.res.ResourcesImpl.loadDrawable(ResourcesImpl.java:910)
+                                                                                                    	at android.content.res.Resources.loadDrawable(Resources.java:1070)
+                                                                                                    	at android.content.res.Resources.getDrawableForDensity(Resources.java:1060)
+                                                                                                    	at android.content.res.Resources.getDrawable(Resources.java:997)
+                                                                                                    	at android.graphics.drawable.Icon.loadDrawableInner(Icon.java:484)
+                                                                                                    	at android.graphics.drawable.Icon.loadDrawable(Icon.java:373)
+                                                                                                    	at android.graphics.drawable.Icon.loadDrawableAsUser(Icon.java:591)
+                                                                                                    	at com.android.systemui.statusbar.StatusBarIconView.getIcon(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:73)
+                                                                                                    	at com.android.systemui.statusbar.StatusBarIconView.updateDrawable(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:18)
+                                                                                                    	at com.android.systemui.statusbar.StatusBarIconView.set(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:123)
+                                                                                                    	at com.android.systemui.statusbar.notification.icon.IconManager.setIcon(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:92)
+                                                                                                    	at com.android.systemui.statusbar.notification.icon.IconManager.createIcons(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:100)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.inflation.NotificationRowBinderImpl.inflateViews(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:41)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.NotifInflaterImpl.inflateViewsImpl(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:10)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.NotifInflaterImpl.inflateViews(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:6)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.coordinator.PreparationCoordinator.inflateEntry(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:44)
+2026-11-15 10:21:59.149 26586-26586 Icon                    com.android.systemui                 E  Unable to load resource 0x7f0f0000 from pkg=com.aistudio.linkmesh.qrxvzt
+                                                                                                    android.content.res.Resources$NotFoundException: Drawable com.aistudio.linkmesh.qrxvzt:mipmap/ic_launcher with resource ID #0x7f0f0000
+                                                                                                    Caused by: android.content.res.Resources$NotFoundException: File res/mipmap-anydpi-v26/ic_launcher.xml from drawable resource ID #0x7f0f0000
+                                                                                                    	at android.content.res.ResourcesImpl.loadDrawableForCookie(ResourcesImpl.java:1165)
+                                                                                                    	at android.content.res.ResourcesImpl.loadDrawable(ResourcesImpl.java:910)
+                                                                                                    	at android.content.res.Resources.loadDrawable(Resources.java:1070)
+                                                                                                    	at android.content.res.Resources.getDrawableForDensity(Resources.java:1060)
+                                                                                                    	at android.content.res.Resources.getDrawable(Resources.java:997)
+                                                                                                    	at android.graphics.drawable.Icon.loadDrawableInner(Icon.java:484)
+                                                                                                    	at android.graphics.drawable.Icon.loadDrawable(Icon.java:373)
+                                                                                                    	at android.graphics.drawable.Icon.loadDrawableAsUser(Icon.java:591)
+                                                                                                    	at com.oplus.systemui.statusbar.OplusStatusBarIconViewExImpl.reloadIconFromContext(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:40)
+                                                                                                    	at com.android.systemui.statusbar.StatusBarIconView.getIcon(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:87)
+                                                                                                    	at com.android.systemui.statusbar.StatusBarIconView.updateDrawable(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:18)
+                                                                                                    	at com.android.systemui.statusbar.StatusBarIconView.set(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:123)
+                                                                                                    	at com.android.systemui.statusbar.notification.icon.IconManager.setIcon(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:92)
+                                                                                                    	at com.android.systemui.statusbar.notification.icon.IconManager.createIcons(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:100)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.inflation.NotificationRowBinderImpl.inflateViews(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:41)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.NotifInflaterImpl.inflateViewsImpl(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:10)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.NotifInflaterImpl.inflateViews(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:6)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.coordinator.PreparationCoordinator.inflateEntry(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:44)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.coordinator.PreparationCoordinator.inflateRequiredNotifViews(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:167)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.coordinator.PreparationCoordinator$$ExternalSyntheticLambda1.onBeforeFinalizeFilter(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:122)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.ShadeListBuilder$$ExternalSyntheticLambda11.accept(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:10)
+                                                                                                    	at com.android.systemui.util.NamedListenerSet.forEachTraced(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:13)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.ShadeListBuilder.$r8$lambda$l4PwF27vkvsssdGTFjxwGcU4jjs(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:179)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.ShadeListBuilder$$ExternalSyntheticLambda10.run(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:3)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.NotifPipelineChoreographerImpl$frameCallback$1.doFrame(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:41)
+                                                                                                    	at android.view.Choreographer$CallbackRecord.run(Choreographer.java:1850)
+2026-11-15 10:21:59.149 26586-26586 Icon                    com.android.systemui                 E  	at android.view.Choreographer$CallbackRecord.run(Choreographer.java:1861)
+                                                                                                    	at android.view.Choreographer.doCallbacks(Choreographer.java:1373)
+                                                                                                    	at android.view.Choreographer.doFrame(Choreographer.java:1225)
+                                                                                                    	at android.view.Choreographer$FrameDisplayEventReceiver.run(Choreographer.java:1835)
+                                                                                                    	at android.os.Handler.handleCallback(Handler.java:1027)
+                                                                                                    	at android.os.Handler.dispatchMessage(Handler.java:108)
+                                                                                                    	at android.os.Looper.loopOnce(Looper.java:302)
+                                                                                                    	at android.os.Looper.loop(Looper.java:412)
+                                                                                                    	at android.app.ActivityThread.main(ActivityThread.java:9992)
+                                                                                                    	at java.lang.reflect.Method.invoke(Native Method)
+                                                                                                    	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:613)
+                                                                                                    	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1074)
+                                                                                                    Caused by: android.content.res.Resources$NotFoundException: Drawable com.aistudio.linkmesh.qrxvzt:drawable/ic_launcher_background with resource ID #0x7f0700a0
+                                                                                                    Caused by: android.content.res.Resources$NotFoundException: File res/drawable/ic_launcher_background.xml from drawable resource ID #0x7f0700a0
+                                                                                                    	at android.content.res.ResourcesImpl.loadDrawableForCookie(ResourcesImpl.java:1165)
+                                                                                                    	at android.content.res.ResourcesImpl.loadDrawable(ResourcesImpl.java:910)
+                                                                                                    	at android.content.res.Resources.loadDrawable(Resources.java:1070)
+                                                                                                    	at android.content.res.TypedArray.getDrawableForDensity(TypedArray.java:1027)
+                                                                                                    	at android.graphics.drawable.AdaptiveIconDrawable.updateLayerFromTypedArray(AdaptiveIconDrawable.java:590)
+                                                                                                    	at android.graphics.drawable.AdaptiveIconDrawable.inflateLayers(AdaptiveIconDrawable.java:554)
+                                                                                                    	at android.graphics.drawable.AdaptiveIconDrawable.inflate(AdaptiveIconDrawable.java:270)
+                                                                                                    	at android.graphics.drawable.DrawableInflater.inflateFromXmlForDensity(DrawableInflater.java:141)
+                                                                                                    	at android.graphics.drawable.Drawable.createFromXmlInnerForDensity(Drawable.java:1395)
+                                                                                                    	at android.graphics.drawable.Drawable.createFromXmlForDensity(Drawable.java:1356)
+                                                                                                    	at android.content.res.ResourcesImpl.loadXmlDrawable(ResourcesImpl.java:1197)
+                                                                                                    	at android.content.res.ResourcesImpl.loadDrawableForCookie(ResourcesImpl.java:1129)
+                                                                                                    	at android.content.res.ResourcesImpl.loadDrawable(ResourcesImpl.java:910)
+                                                                                                    	at android.content.res.Resources.loadDrawable(Resources.java:1070)
+                                                                                                    	at android.content.res.Resources.getDrawableForDensity(Resources.java:1060)
+                                                                                                    	at android.content.res.Resources.getDrawable(Resources.java:997)
+                                                                                                    	at android.graphics.drawable.Icon.loadDrawableInner(Icon.java:484)
+                                                                                                    	at android.graphics.drawable.Icon.loadDrawable(Icon.java:373)
+                                                                                                    	at android.graphics.drawable.Icon.loadDrawableAsUser(Icon.java:591)
+                                                                                                    	at com.oplus.systemui.statusbar.OplusStatusBarIconViewExImpl.reloadIconFromContext(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:40)
+                                                                                                    	at com.android.systemui.statusbar.StatusBarIconView.getIcon(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:87)
+                                                                                                    	at com.android.systemui.statusbar.StatusBarIconView.updateDrawable(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:18)
+                                                                                                    	at com.android.systemui.statusbar.StatusBarIconView.set(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:123)
+                                                                                                    	at com.android.systemui.statusbar.notification.icon.IconManager.setIcon(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:92)
+                                                                                                    	at com.android.systemui.statusbar.notification.icon.IconManager.createIcons(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:100)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.inflation.NotificationRowBinderImpl.inflateViews(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:41)
+                                                                                                    	at com.android.systemui.statusbar.notification.collection.NotifInflaterImpl.inflateViewsImpl(go/retraceme 08f62653a88a821b3c4bd82109d29b2d1b7526966d8f128668f6237d138ee7f7:10)

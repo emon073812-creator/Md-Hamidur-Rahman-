@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">মাদ্রাসা স্মার্ট কন্টাক্ট</string>
+    <string name="default_madrasah_name">দারুল উলুম মাদ্রাসা</string>
+    <string name="nav_home">হোম</string>
+    <string name="nav_absentees">আজকের অনুপস্থিত</string>
+    <string name="nav_settings">সেটিংস</string>
+    <string name="search_global_hint">নাম, রোল বা মোবাইল নম্বর দিয়ে খুঁজুন...</string>
+    <string name="search_class_hint">এই শ্রেণিতে খুঁজুন...</string>
+    <string name="tab_contacts">কন্টাক্ট তালিকা</string>
+    <string name="tab_attendance">আজকের হাজিরা</string>
+    <string name="btn_add_class">+ নতুন শ্রেণি</string>
+    <string name="btn_add_student">+ নতুন শিক্ষার্থী</string>
+    <string name="admin_locked">লক করা</string>
+    <string name="admin_unlocked">অ্যাডমিন মোড</string>
+    <string name="lock_now">লক করুন</string>
+</resources>

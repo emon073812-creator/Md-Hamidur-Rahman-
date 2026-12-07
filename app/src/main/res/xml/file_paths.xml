@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <files-path name="linkmesh_media" path="media/" />
+    <files-path name="linkmesh_avatars" path="avatars/" />
+    <cache-path name="linkmesh_cache" path="." />
+</paths>
